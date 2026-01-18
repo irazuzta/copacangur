@@ -1,0 +1,28 @@
+site_name: Solucions Copa Cangur 2023
+site_description: Resolucions pas a pas de la categoria Cadet
+theme:
+  name: material
+  palette:
+    primary: teal
+    accent: purple
+  features:
+    - navigation.indexes
+    - navigation.top
+
+# Configuració necessària per veure les fórmules matemàtiques
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.details
+  - admonition
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://polyfill.io/v3/polyfill.min.js?features=es6
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Inici: index.md
+  - Solucions Detallades: solucions.md
+  - Competències ESO: competencies.md
