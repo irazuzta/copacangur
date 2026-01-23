@@ -1,28 +1,47 @@
-site_name: Solucions Copa Cangur 2023
-site_description: Resolucions pas a pas de la categoria Cadet
+site_name: Solucions Copa Cangur
+site_description: Resolucions pas a pas de la Copa Cangur
+site_url: https://el-teu-usuari.github.io/solucions-cangur-2023/
+
 theme:
   name: material
+  language: ca             # Posa la interfície en català
   palette:
-    primary: teal
-    accent: purple
+    primary: teal          # Color principal
+    accent: purple         # Color d'èmfasi
   features:
-    - navigation.indexes
-    - navigation.top
+    - navigation.indexes   # Permet fer clic als títols de carpeta
+    - navigation.top       # Botó per tornar a dalt
+    - navigation.tabs      # (Opcional) Menú superior tipus pestanyes
+#    - navigation.expand    # Obre les carpetes automàticament
 
-# Configuració necessària per veure les fórmules matemàtiques
+# Extensions per a fórmules matemàtiques, avisos i taules
 markdown_extensions:
   - pymdownx.arithmatex:
       generic: true
   - pymdownx.superfences
   - pymdownx.details
   - admonition
+  - toc:
+      permalink: true
+  - attr_list
 
+# ELS PLUGINS MÀGICS (Aquí està el canvi important)
+plugins:
+  - search
+  - awesome-pages:         # Aquest ordena les carpetes sol!
+      filename: .pages
+  - tags:
+      tags_file: etiquetes.md
+  - include-markdown:
+      opening_tag: "{%"
+      closing_tag: "%}"
+      preserve_includer_indent: true
+  
+# Scripts per fer que es vegin les fórmules
 extra_javascript:
   - javascripts/mathjax.js
   - https://polyfill.io/v3/polyfill.min.js?features=es6
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
 
-nav:
-  - Inici: index.md
-  - Solucions Detallades: solucions.md
-  - Competències ESO: competencies.md
+# NOTA: Fixa't que NO hi ha secció 'nav'. 
+# El plugin awesome-pages la crea sola llegint les carpetes.

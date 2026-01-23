@@ -1,0 +1,3 @@
+nav:
+  - ...                # Manté l'ordre automàtic dels .md
+  - "Enunciat PDF": "/solucions-cangur-2023/Anys/2023/tarda/2023_cadet_tarda_enunciats.pdf"

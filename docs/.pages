@@ -1,0 +1,6 @@
+nav:
+  - index.md          # La pàgina de benvinguda (Inici)
+  - Anys              # La carpeta de l'any actual
+  - etiquetes.md      # El cercador per temes
+# - competencies.md   # La taula curricular
+#  - solucions.md
