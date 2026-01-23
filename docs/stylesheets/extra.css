@@ -1,0 +1,27 @@
+/* Contenidor per alinear títol i imprimir */
+.header-container {
+    display: flex;
+    justify-content: space-between; /* Empeny l'enllaç a la dreta */
+    align-items: baseline;          /* Alinea el text per la part de sota */
+    border-bottom: 1px solid #eee;  /* Una línia fina decorativa */
+    margin-bottom: 20px;
+}
+
+.print-link {
+    font-size: 0.45em; /* Molt discret */
+    font-weight: normal;
+    text-decoration: none;
+    opacity: 0.5;      /* Color suau */
+}
+
+.print-link:hover {
+    opacity: 1;        /* Es destaca una mica en passar el ratolí */
+    color: #ee3333;    /* Color d'alerta o el que vulguis */
+}
+
+/* Important: amagar l'enllaç quan realment s'estigui imprimint */
+@media print {
+    .print-link {
+        display: none !important;
+    }
+}

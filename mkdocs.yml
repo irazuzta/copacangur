@@ -12,6 +12,9 @@ theme:
     - navigation.indexes   # Permet fer clic als títols de carpeta
     - navigation.top       # Botó per tornar a dalt
     - navigation.tabs      # (Opcional) Menú superior tipus pestanyes
+    - navigation.instant
+    - navigation.tracking
+    - content.action.view  # Afegeix botons d'acció
 #    - navigation.expand    # Obre les carpetes automàticament
 
 # Extensions per a fórmules matemàtiques, avisos i taules
